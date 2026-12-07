@@ -1,0 +1,26 @@
+{
+  "paging": {"page": 1, "count": 1, "maxPage": 1, "itemsTotal": 1, "prevUrl": null, "nextUrl": null},
+  "packages": [
+    {
+      "id": "com.rchahal.livingroomdashboard",
+      "title": "Living Room",
+      "iconUri": "https://ravichahal84.github.io/webos-living-room-repo/icon.png",
+      "manifestUrl": "https://ravichahal84.github.io/webos-living-room-repo/api/manifest.json",
+      "manifest": {
+        "id": "com.rchahal.livingroomdashboard",
+        "version": "1.6.1",
+        "type": "web",
+        "title": "Living Room",
+        "appDescription": "Living room dashboard with favourite apps.",
+        "iconUri": "https://ravichahal84.github.io/webos-living-room-repo/icon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://ravichahal84.github.io/webos-living-room-repo/com.rchahal.livingroomdashboard_1.6.1_all.ipk",
+        "ipkHash": {"sha256": "7bfac1e1d04fcf8d65eb50a147bb64e249bd6beb55c5436b3943587161e0278d"},
+        "ipkSize": 177290
+      },
+      "pool": "main",
+      "category": "utility",
+      "shortDescription": "Living room dashboard"
+    }
+  ]
+}
